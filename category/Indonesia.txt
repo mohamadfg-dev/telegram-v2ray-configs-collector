@@ -1,1 +1,1 @@
-vless://d342d11e-d224-4463-b982-532309285094@43.173.1.153:8443?path=/&security=tls&encryption=none&insecure=0&host=ccc.010304.xyz&fp=chrome&type=ws&allowInsecure=0&sni=ccc.010304.xyz#🇮🇩 ID | 43.173.1.153
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=firefox&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/&encryption=none#🇮🇩 ID | 31.58.212.76

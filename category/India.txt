@@ -1,1 +1,2 @@
-vless://a1d69878-0827-46e4-8b6f-fe6b6bfb82d4@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&security=tls&encryption=none&insecure=0&host=uuk.ir&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#🇮🇳 IN | 140.248.106.77
+ss://YWVzLTEyOC1nY206S2pnMUc4REZZUW94TG0wd3JIS2paUXVudTFKNnJ5b0g@64.227.160.216:12502#🇮🇳 IN | 64.227.160.216
+vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjlkYjRjNzA4LWFlZjgtNDM1OS04MjFiLTM4ZTQ3OTkwYmUwZCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0Ijo4MCwicHMiOiLwn4eu8J+HsyBJTiB8IDE1Mi42Ny44LjIwNSIsInRscyI6IiIsInR5cGUiOiJhdXRvIiwic2VjdXJpdHkiOiJhdXRvIiwic2tpcC1jZXJ0LXZlcmlmeSI6ZmFsc2UsInNuaSI6IjE1Mi42Ny44LjIwNSJ9
