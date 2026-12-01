@@ -1,1 +1,2 @@
-vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@cdn7-39.vk-cdnvideo.com:8443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0#🇨🇿 CZ | 95.133.245.105
+vless://b58564f3-bcc4-4af9-8a47-7ad8039cba93@67.159.18.8:8443?encryption=none&fp=&host=www.novinky.cz&mode=auto&path=/api/v6/media/02b73b0f/&pbk=T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ&security=reality&sid=27f8050c&sni=www.novinky.cz&type=xhttp#🇨🇿 CZ | 67.159.18.8
+vless://351a6c8f-82cd-4f0e-a91b-d94a03878d3e@leviko-nl0341.shopingggg.ir:2083?path=/vless-ws&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=speedtestmark.com#🇨🇿 CZ | 153.76.190.31
