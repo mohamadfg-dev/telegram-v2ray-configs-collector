@@ -1,1 +1,1 @@
-vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?security=reality&flow=xtls-rprx-vision&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&fp=firefox&sni=frames.larchstatic.com&type=tcp&headerType=none&host=frames.larchstatic.com&path=/&encryption=none#🇮🇩 ID | 31.58.212.76
+vless://ed94398f-893f-40c6-b14c-bf02b5f6be16@130.94.95.126:443?security=reality&sni=navi.bankrate.com&fp=chrome&pbk=UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc&sid=2da72ce6&type=tcp&packetEncoding=xudp&encryption=none#🇮🇩 ID | 130.94.95.126

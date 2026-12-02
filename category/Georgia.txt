@@ -1,1 +1,2 @@
-vless://8ed234a6-e129-442c-a482-aae569c3834f@93.190.9.97:3090?encryption=none&security=none&type=grpc&serviceName=vless&mode=multi#🇬🇪 GE | 93.190.9.97
+vless://3c60082a-1b2a-576b-b241-577e3913aaa6@finland.claudpath.com:8443?encryption=none&security=reality&sni=cdn8-68.cachemesh.top&fp=chrome&pbk=wKtWduFeuLfED3gUZo3KE4_EKlBTK7sNk3DXgRF7HSk&sid=172066e9&type=xhttp&mode=stream-one&path=/xhttp#🇬🇪 GE | 104.243.192.50
+vless://3c60082a-1b2a-576b-b241-577e3913aaa6@finland.claudpath.com:8443?encryption=none&security=reality&sni=cdn8-68.cachemesh.top&fp=chrome&pbk=wKtWduFeuLfED3gUZo3KE4_EKlBTK7sNk3DXgRF7HSk&sid=172066e9&type=xhttp&mode=stream-one&path=/xhttp#🇬🇪 GE | 104.243.192.50
