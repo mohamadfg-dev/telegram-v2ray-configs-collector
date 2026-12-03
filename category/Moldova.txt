@@ -1,1 +1,1 @@
-vless://0f11b72f-1af1-4f0a-b992-87a8241d9213@143.246.204.21:443?mode=auto&path=/assets/1117b6ce&security=reality&encryption=none&pbk=YEyZf6GvVcUG2VJnxyWOJQd8_ORz0n8Tw8Hs417OPxo&fp=chrome&type=xhttp&sni=packages.gitlab.com&sid=5b524cdb28b6824a#🇲🇩 MD | 143.246.204.21
+vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#🇲🇩 MD | 85.133.228.198
