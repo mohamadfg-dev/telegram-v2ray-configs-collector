@@ -1,1 +1,2 @@
-vless://f667a096-5231-4cfb-8759-92bb32473139@77.91.68.70:55983?encryption=none&security=reality&sni=yahoo.com&pbk=nWQ7b9l9X6N3PrXLgIzOvMM8iSYrqjVHEb9ikWxqYSg&sid=0e&type=tcp&headerType=none#🇦🇲 AM | 77.91.68.70
+vless://5af36049-9035-e0ff-2068-fe92987e5b17@adw.dovmav.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=9aedd2b94769#🇦🇲 AM | 85.90.207.233
+vless://65e6ce01-105c-4c53-b93e-2a3a9b7ab631@88.218.94.135:2053?mode=gun&security=reality&encryption=none&pbk=II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs&fp=chrome&type=grpc&serviceName=eclipse&sni=www.apple.com&sid=35f7730dd4269c5d#🇦🇲 AM | 88.218.94.135
