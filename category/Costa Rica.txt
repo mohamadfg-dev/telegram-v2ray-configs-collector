@@ -1,1 +1,1 @@
-vless://9443badf-414f-4b12-b19a-7cc2c7431163@190.93.244.47:8443?path=/man&security=tls&encryption=none&host=moz.ar-marz.fun&fp=firefox&type=ws&sni=moz.ar-marz.fun#🇨🇷 CR | 190.93.244.47
+vless://c35050ce-01ab-45a9-91b8-54cec637d0a8@elliot.ns.cloudflare.com:443?encryption=none&security=tls&sni=octopusss5.info&insecure=0&allowInsecure=0&type=ws&host=octopusss5.info&path=/udfyfws@ThePackageCom#🇨🇷 CR | 2803:f800:50::6ca2:c1a2

@@ -1,1 +1,6 @@
-ss://YWVzLTEyOC1nY206MllobkFEUDd2RWNyNmYrRkF0aVpTN0ZyODAxZ2JjWDM@103.106.228.33:17938#🇯🇵 JP | 103.106.228.33
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:13212?encryption=none&type=tcp&security=reality&pbk=4VguZbm-S2NkLpi7gLDsQMv2eDXP2LucxsvTiEt98yY&sid=961f7127a015ba&sni=v1-dy.ixigua.com&fp=edge&flow=xtls-rprx-vision#🇯🇵 JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:34819?encryption=none&type=tcp&security=reality&pbk=Turycs6o-6HFz1N2f2T16nSSgUUhcof6t2Bsph8NKxs&sid=649097ca6e89&sni=updates.cdn-apple.com&fp=edge&flow=xtls-rprx-vision#🇯🇵 JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
+ss://YWVzLTEyOC1nY206bno1WkgwVWRKM0VUdm9GNDhoU3d0eGJw@161.33.200.217:443#🇯🇵 JP | 161.33.200.217
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:13212?encryption=none&type=tcp&security=reality&pbk=4VguZbm-S2NkLpi7gLDsQMv2eDXP2LucxsvTiEt98yY&sid=961f7127a015ba&sni=v1-dy.ixigua.com&fp=edge&flow=xtls-rprx-vision#🇯🇵 JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
+vless://e76ae55a-8118-452f-86c9-abe0a39e8232@dddz-3-z.473221.xyz:34819?encryption=none&type=tcp&security=reality&pbk=Turycs6o-6HFz1N2f2T16nSSgUUhcof6t2Bsph8NKxs&sid=649097ca6e89&sni=updates.cdn-apple.com&fp=edge&flow=xtls-rprx-vision#🇯🇵 JP | 2406:da14:1a18:3700:d174:cbb3:a73f:2d3e
+trojan://gfVP588mN_WKDUVTnHq18uO7fCdlDW76Wu0Zbd7vtzs@jpk.wentibuxiaobuda.xyz:9443?sni=jpk.wentibuxiaobuda.xyz&type=tcp#🇯🇵 JP | 156.246.93.237
