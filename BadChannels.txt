@@ -49,6 +49,7 @@ Not Match: https://t.me/s/ghalagyann2
 Bad Response: https://t.me/s/ghotb_scarf 
 Not Match: https://t.me/s/ghotb_scarf 
 Not Match: https://t.me/s/hacknashid 
+Other Error: https://t.me/s/hope_net 
 Not Match: https://t.me/s/hormozvpn 
 Not Match: https://t.me/s/imhdiyvp 
 Bad Response: https://t.me/s/info_2it_channel 
@@ -68,6 +69,7 @@ Not Match: https://t.me/s/kurdistan_vpn_perfectt
 Not Match: https://t.me/s/lexernet 
 Not Match: https://t.me/s/lightning6 
 Not Match: https://t.me/s/lombo_channel 
+Not Match: https://t.me/s/lranonline_new 
 Not Match: https://t.me/s/mahxray 
 Bad Response: https://t.me/s/manzariyeh_rasht 
 Not Match: https://t.me/s/manzariyeh_rasht 
@@ -81,13 +83,11 @@ Not Match: https://t.me/s/mood_tarinhaa
 Bad Response: https://t.me/s/msv2flyng 
 Not Match: https://t.me/s/msv2flyng 
 Not Match: https://t.me/s/msv2ray 
-Not Match: https://t.me/s/mtproxy_lists 
 Bad Response: https://t.me/s/nationalproxytelegram 
 Not Match: https://t.me/s/nationalproxytelegram 
 Not Match: https://t.me/s/netaccount 
 Not Match: https://t.me/s/nim_vpn_ir 
 Not Match: https://t.me/s/noforcedheaven 
-Not Match: https://t.me/s/noviin_tel 
 Not Match: https://t.me/s/npvv2rayfilter 
 Not Match: https://t.me/s/ntconfig 
 Not Match: https://t.me/s/ntgreenplus 
@@ -158,6 +158,7 @@ Not Match: https://t.me/s/v2ray_v_vpn
 Not Match: https://t.me/s/v2ray_vmes 
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
+Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
@@ -183,7 +184,6 @@ Not Match: https://t.me/s/vmess_iran
 Bad Response: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmessiran 
-Other Error: https://t.me/s/vmesskhodam 
 Not Match: https://t.me/s/vmessorg 
 Not Match: https://t.me/s/vp_n1 
 Not Match: https://t.me/s/vpn451 
