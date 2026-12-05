@@ -1,2 +1,1 @@
-vless://71b9b927-f2bd-4443-bd61-85518410be69@141.0.187.228:2083?path=/vless-ws&security=tls&encryption=none&insecure=0&fp=firefox&type=ws&allowInsecure=0&sni=speedtestmark.com#🇪🇪 EE | 141.0.187.228
 vless://9a597d68-6688-4046-bf24-a5a541e115e0@77.83.198.104:8443?encryption=none&sid=f8d0271b4b5f9efc&flow=xtls-rprx-vision&fp=chrome&pbk=6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU&headerType=none&sni=www.apple.com&type=tcp&security=reality#🇪🇪 EE | 77.83.198.104

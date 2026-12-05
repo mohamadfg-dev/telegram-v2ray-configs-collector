@@ -1,2 +1,1 @@
-vless://baf97198-0de7-4cba-aa68-f47e463edec1@angel.wowwow851.ir:20873?security=&encryption=none&headerType=&type=tcp#🇸🇪 SE | 13.49.237.153
 vless://beda6bd0-7ce4-477a-91f1-860d018dbfcb@lodizu.hagrid-connected.com:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=lodizu.hagrid-connected.com#🇸🇪 SE | 206.168.213.117
