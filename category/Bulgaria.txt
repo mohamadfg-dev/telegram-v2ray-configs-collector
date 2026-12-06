@@ -1,2 +1,1 @@
-vless://5289399d-8266-49d4-91be-bd524db40bd2@217.217.227.95:443?mode=auto&path=/sds&security=reality&encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&pbk=azjNxd1eEadTbU4DBbkJiv2Tpd0t94IXIemgbkBrQk4&host=217.217.227.95&fp=firefox&spx=/0e982b9e69e5a75&type=xhttp&sni=www.cloudflare.com&sid=c1095a663aa2#🇧🇬 BG | 217.217.227.95
-ss://YWVzLTI1Ni1jZmI6NFIzaFVmWjJGSGhEbU5jUA@213.183.63.60:9061#🇧🇬 BG | 213.183.63.60
+vless://7a8fb6af-fd2b-409e-ab1d-729d3bc80e8c@p1real5.greewebservices.ir:1270?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#🇧🇬 BG | 131.123.41.168
