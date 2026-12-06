@@ -15,6 +15,7 @@ Bad Response: https://t.me/s/bislullproxy
 Not Match: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/black_vpn1 
 Not Match: https://t.me/s/canfing_vpn 
+Not Match: https://t.me/s/chanel_v2ray_2 
 Not Match: https://t.me/s/change_ip1 
 Not Match: https://t.me/s/club_profsor 
 Not Match: https://t.me/s/configms 
@@ -26,6 +27,7 @@ Not Match: https://t.me/s/connect_sho
 Bad Response: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/customv2ray 
+Not Match: https://t.me/s/dalton_ping 
 Not Match: https://t.me/s/dargiiriis 
 Not Match: https://t.me/s/darkfiilter 
 Not Match: https://t.me/s/deamnet_proxy 
@@ -47,6 +49,7 @@ Not Match: https://t.me/s/ghalagyann
 Not Match: https://t.me/s/ghalagyann2 
 Bad Response: https://t.me/s/ghotb_scarf 
 Not Match: https://t.me/s/ghotb_scarf 
+Not Match: https://t.me/s/golestan_vpn 
 Not Match: https://t.me/s/hacknashid 
 Other Error: https://t.me/s/hope_net 
 Not Match: https://t.me/s/hormozvpn 
@@ -68,7 +71,7 @@ Not Match: https://t.me/s/kurdistan_vpn_perfectt
 Not Match: https://t.me/s/lexernet 
 Not Match: https://t.me/s/lightning6 
 Not Match: https://t.me/s/lombo_channel 
-Bad Configs: https://t.me/s/lranonline_new 
+Not Match: https://t.me/s/lranonline_new 
 Not Match: https://t.me/s/mahxray 
 Bad Response: https://t.me/s/manzariyeh_rasht 
 Not Match: https://t.me/s/manzariyeh_rasht 
@@ -165,7 +168,6 @@ Bad Response: https://t.me/s/v2rayn5
 Not Match: https://t.me/s/v2rayn5 
 Not Match: https://t.me/s/v2rayngcloud 
 Not Match: https://t.me/s/v2rayngn 
-Bad Configs: https://t.me/s/v2rayngraisi 
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
 Other Error: https://t.me/s/v2rayngvpn_1 
