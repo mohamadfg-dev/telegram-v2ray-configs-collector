@@ -53,6 +53,7 @@ Not Match: https://t.me/s/golestan_vpn
 Not Match: https://t.me/s/hacknashid 
 Other Error: https://t.me/s/hope_net 
 Not Match: https://t.me/s/hormozvpn 
+Bad Response: https://t.me/s/imhdiyvp 
 Not Match: https://t.me/s/imhdiyvp 
 Bad Response: https://t.me/s/info_2it_channel 
 Not Match: https://t.me/s/info_2it_channel 
@@ -127,6 +128,7 @@ Not Match: https://t.me/s/seven_ping
 Not Match: https://t.me/s/shadowproxy66 
 Other Error: https://t.me/s/shadowsockskeys 
 Bad Configs: https://t.me/s/shh_proxy 
+Not Match: https://t.me/s/singbox1 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
 Not Match: https://t.me/s/srcvpn 
