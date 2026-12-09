@@ -20,7 +20,6 @@ Not Match: https://t.me/s/chanel_v2ray_2
 Not Match: https://t.me/s/change_ip1 
 Not Match: https://t.me/s/club_profsor 
 Not Match: https://t.me/s/configms 
-Other Error: https://t.me/s/configpluse 
 Not Match: https://t.me/s/configscenter 
 Not Match: https://t.me/s/confing_chanel 
 Bad Response: https://t.me/s/connect_sho 
@@ -50,7 +49,6 @@ Not Match: https://t.me/s/ghalagyann
 Not Match: https://t.me/s/ghalagyann2 
 Bad Response: https://t.me/s/ghotb_scarf 
 Not Match: https://t.me/s/ghotb_scarf 
-Not Match: https://t.me/s/golestan_vpn 
 Not Match: https://t.me/s/hacknashid 
 Other Error: https://t.me/s/hope_net 
 Not Match: https://t.me/s/hormozvpn 
@@ -137,7 +135,6 @@ Not Match: https://t.me/s/summertimeus
 Not Match: https://t.me/s/svnteam 
 Bad Response: https://t.me/s/tawanaclub 
 Not Match: https://t.me/s/tawanaclub 
-Bad Configs: https://t.me/s/tehranargo 
 Not Match: https://t.me/s/tiny_vpn_official 
 Bad Configs: https://t.me/s/ultranett 
 Not Match: https://t.me/s/ultrasurf_12 
@@ -164,7 +161,6 @@ Not Match: https://t.me/s/v2ray_v_vpn
 Not Match: https://t.me/s/v2ray_vmes 
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
-Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
@@ -174,7 +170,6 @@ Not Match: https://t.me/s/v2rayngcloud
 Not Match: https://t.me/s/v2rayngn 
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
-Other Error: https://t.me/s/v2rayngvpn_1 
 Not Match: https://t.me/s/v2rayvpn2 
 Not Match: https://t.me/s/v2reay 
 Not Match: https://t.me/s/v2ret 
@@ -190,6 +185,7 @@ Not Match: https://t.me/s/vmess_iran
 Bad Response: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmessiran 
+Other Error: https://t.me/s/vmesskhodam 
 Not Match: https://t.me/s/vmessorg 
 Not Match: https://t.me/s/vp_n1 
 Not Match: https://t.me/s/vpn451 
@@ -206,4 +202,3 @@ Not Match: https://t.me/s/vpnplusee_free
 Not Match: https://t.me/s/vpnstable 
 Not Match: https://t.me/s/vpnx1x 
 Not Match: https://t.me/s/vtworay_wolf 
-Other Error: https://t.me/s/vpnv2r4y 
