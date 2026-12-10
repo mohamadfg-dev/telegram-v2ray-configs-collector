@@ -1,1 +1,2 @@
+vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@196.242.10.27:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#🇦🇺 AU | 196.242.10.27
 vless://5fcdc9b7-e70f-4a5c-85c3-e018ad818326@82.24.203.20:2087?path=/fd5ba98a3970&security=none&encryption=none&type=ws#🇦🇺 AU | 82.24.203.20

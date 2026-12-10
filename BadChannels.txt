@@ -1,4 +1,5 @@
 Not Match: https://t.me/s/AchaVPN 
+Not Match: https://t.me/s/Artemisvpn1 
 Bad Response: https://t.me/s/vless_config 
 Not Match: https://t.me/s/vless_config 
 Bad Response: https://t.me/s/heyatserver 
@@ -15,11 +16,13 @@ Not Match: https://t.me/s/avaalvpn
 Bad Response: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/black_vpn1 
+Other Error: https://t.me/s/bored_vpn 
 Not Match: https://t.me/s/canfing_vpn 
 Not Match: https://t.me/s/chanel_v2ray_2 
 Not Match: https://t.me/s/change_ip1 
 Not Match: https://t.me/s/club_profsor 
 Not Match: https://t.me/s/configms 
+Other Error: https://t.me/s/configpluse 
 Not Match: https://t.me/s/configscenter 
 Not Match: https://t.me/s/confing_chanel 
 Bad Response: https://t.me/s/connect_sho 
