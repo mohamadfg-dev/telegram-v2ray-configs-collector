@@ -1,4 +1,2 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?encryption=none&type=grpc&security=tls&sni=static-7wpa.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#🇷🇸 RS | 150.40.126.36
 vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@45.130.125.96:443?path=/tsghdws&security=tls&encryption=none&insecure=0&host=octopusss4.com&type=ws&allowInsecure=0&sni=octopusss4.com#🇷🇸 RS | 45.130.125.96
 vless://b37be529-83c9-4851-a3cf-73d7d05bf308@45.130.125.76:8443?path=/&security=tls&encryption=none&insecure=0&host=drrfddgbv.turbooserver.net.tr&type=ws&allowInsecure=0&sni=drrfddgbv.turbooserver.net.tr#🇷🇸 RS | 45.130.125.76
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?encryption=none&type=grpc&security=tls&sni=static-7wpa.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#🇷🇸 RS | 150.40.126.36
