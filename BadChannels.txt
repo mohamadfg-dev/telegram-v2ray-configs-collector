@@ -112,6 +112,7 @@ Bad Response: https://t.me/s/proxyandvpnofficial1
 Not Match: https://t.me/s/proxyandvpnofficial1 
 Not Match: https://t.me/s/proxycrone 
 Not Match: https://t.me/s/proxygodratmand 
+Not Match: https://t.me/s/prroxyng 
 Not Match: https://t.me/s/pydriclub 
 Bad Response: https://t.me/s/qafor_1 
 Not Match: https://t.me/s/qafor_1 
@@ -126,8 +127,8 @@ Not Match: https://t.me/s/server_nekobox
 Not Match: https://t.me/s/serversiran11 
 Not Match: https://t.me/s/seven_ping 
 Not Match: https://t.me/s/shadowproxy66 
-Other Error: https://t.me/s/shadowsockskeys 
 Bad Configs: https://t.me/s/shh_proxy 
+Not Match: https://t.me/s/skivpn 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
 Not Match: https://t.me/s/srcvpn 
@@ -187,7 +188,6 @@ Not Match: https://t.me/s/vmess_iran
 Bad Response: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmessiran 
-Other Error: https://t.me/s/vmesskhodam 
 Not Match: https://t.me/s/vmessorg 
 Not Match: https://t.me/s/vp_n1 
 Not Match: https://t.me/s/vpn451 
