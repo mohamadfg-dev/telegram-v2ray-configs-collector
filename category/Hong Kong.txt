@@ -1,2 +1,2 @@
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#undefined HK | 185.14.47.138
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?mux=1&allowInsecure=1&sni=peaceful-lamprey.otter826.click#undefined HK | 185.14.47.138
+trojan://UX82473651@peaceful-lamprey.otter826.click:443?allowInsecure=1&sni=peaceful-lamprey.otter826.click#undefined HK | 185.14.47.138
+vless://d65700f9-cac0-4178-8464-0e151e8c10ff@43.159.7.40:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=media-hkg-relay.appcli.net&fp=firefox&security=reality&pbk=9fipKZKuS48mm-xNzPjROF3RX7zHU6frSZUGOEc6OR4&sid=8341#undefined HK | 43.159.7.40

@@ -1,1 +1,1 @@
-vless://805176fb-9aef-4dd9-88de-ffa8d66d7b83@areal1.greewebservices.ir:2425?security=reality&encryption=none&pbk=MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o&headerType=none&fp=chrome&type=tcp&sni=play.googleapis.com&sid=9b60d3#🇧🇬 BG | 131.123.37.152
+vless://16df1de4-c945-4978-acc0-29e37d6b3ce5@217.60.52.102:3747?flow=xtls-rprx-vision&security=reality&sni=bg47.static-s3.org&fp=firefox&pbk=i5bWgodU_XBuQ6ZkAuq0OJvy7UPzkn2gHY8wiQfRgwM&sid=06b075f8f33e69fa#🇧🇬 BG | 217.60.52.102
