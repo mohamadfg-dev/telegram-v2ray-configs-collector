@@ -1,1 +1,1 @@
-vless://931729a8-3c20-4841-89a1-f18dc9ce0a6f@cdn7-39.vk-cdnvideo.com:8443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0#🇨🇿 CZ | 95.133.245.169
+vless://893fdb90-b1a1-4235-8f0d-56aac1cfde9e@103.200.28.8:25812?pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#🇨🇿 CZ | 103.200.28.8
