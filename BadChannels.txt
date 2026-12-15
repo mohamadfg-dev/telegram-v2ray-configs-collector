@@ -28,10 +28,8 @@ Not Match: https://t.me/s/connect_sho
 Bad Response: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/customv2ray 
-Not Match: https://t.me/s/dalton_ping 
 Not Match: https://t.me/s/dargiiriis 
 Not Match: https://t.me/s/darkfiilter 
-Not Match: https://t.me/s/deamnet_proxy 
 Not Match: https://t.me/s/drvpn_net 
 Not Match: https://t.me/s/entrynet 
 Not Match: https://t.me/s/evay_vpn 
@@ -73,7 +71,7 @@ Not Match: https://t.me/s/kurdistan_vpn_perfectt
 Not Match: https://t.me/s/lexernet 
 Not Match: https://t.me/s/lightning6 
 Not Match: https://t.me/s/lombo_channel 
-Not Match: https://t.me/s/lranonline_new 
+Bad Configs: https://t.me/s/lranonline_new 
 Not Match: https://t.me/s/mahxray 
 Bad Response: https://t.me/s/manzariyeh_rasht 
 Not Match: https://t.me/s/manzariyeh_rasht 
@@ -127,7 +125,6 @@ Not Match: https://t.me/s/server_nekobox
 Not Match: https://t.me/s/serversiran11 
 Not Match: https://t.me/s/seven_ping 
 Not Match: https://t.me/s/shadowproxy66 
-Other Error: https://t.me/s/shadowsockskeys 
 Bad Configs: https://t.me/s/shh_proxy 
 Bad Configs: https://t.me/s/sinavm 
 Bad Configs: https://t.me/s/skivpn 
@@ -173,6 +170,7 @@ Bad Response: https://t.me/s/v2rayn5
 Not Match: https://t.me/s/v2rayn5 
 Not Match: https://t.me/s/v2rayngcloud 
 Not Match: https://t.me/s/v2rayngn 
+Bad Configs: https://t.me/s/v2rayngraisi 
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
 Not Match: https://t.me/s/v2rayvpn2 
