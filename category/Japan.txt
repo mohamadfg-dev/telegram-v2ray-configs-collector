@@ -1,1 +1,4 @@
+vmess://eyJ2IjoiMiIsInBzIjoi8J+Hr/Cfh7UgSlAgfCAxNjguMTM4LjQzLjc1IiwiYWRkIjoiMTY4LjEzOC40My43NSIsInBvcnQiOiI4MCIsImlkIjoiMTFjMzYyN2YtMzFlOC00Njk1LWRmYmQtMzQwNzZlMmYxZjVkIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwiaG9zdCI6Im5vbmUiLCJwYXRoIjoiL2NjdHYxMy5tM3U4In0=
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5#🇯🇵 JP | 23.175.24.78
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.42.226:5555#🇯🇵 JP | 47.245.42.226
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#🇯🇵 JP | 47.245.40.193
