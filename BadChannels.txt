@@ -17,6 +17,7 @@ Not Match: https://t.me/s/avaalvpn
 Bad Response: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/black_vpn1 
+Bad Configs: https://t.me/s/bored_vpn 
 Not Match: https://t.me/s/canfing_vpn 
 Not Match: https://t.me/s/change_ip1 
 Not Match: https://t.me/s/club_profsor 
@@ -108,6 +109,7 @@ Bad Configs: https://t.me/s/proxie
 Not Match: https://t.me/s/proxse11 
 Bad Response: https://t.me/s/proxy_hiddfy 
 Not Match: https://t.me/s/proxy_hiddfy 
+Not Match: https://t.me/s/proxy_kafee 
 Other Error: https://t.me/s/proxy_mtproto_vpns_free 
 Bad Configs: https://t.me/s/proxy_v2box 
 Bad Response: https://t.me/s/proxyandvpnofficial1 
@@ -131,6 +133,7 @@ Not Match: https://t.me/s/seven_ping
 Not Match: https://t.me/s/shadowproxy66 
 Bad Configs: https://t.me/s/shh_proxy 
 Bad Configs: https://t.me/s/sinavm 
+Not Match: https://t.me/s/singbox1 
 Bad Configs: https://t.me/s/skivpn 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
@@ -167,6 +170,7 @@ Not Match: https://t.me/s/v2ray_vmes
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
 Bad Configs: https://t.me/s/v2rayargon 
+Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
@@ -176,7 +180,6 @@ Not Match: https://t.me/s/v2rayngcloud
 Not Match: https://t.me/s/v2rayngn 
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
-Other Error: https://t.me/s/v2rayprotocol 
 Not Match: https://t.me/s/v2rayvpn2 
 Not Match: https://t.me/s/v2reay 
 Not Match: https://t.me/s/v2ret 
@@ -208,4 +211,5 @@ Not Match: https://t.me/s/vpnplusee_free
 Not Match: https://t.me/s/vpnstable 
 Not Match: https://t.me/s/vpnx1x 
 Not Match: https://t.me/s/vtworay_wolf 
+Other Error: https://t.me/s/vpnv2r4y 
 Bad Configs: https://t.me/s/as12rgh 
