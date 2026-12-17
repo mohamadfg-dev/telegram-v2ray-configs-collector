@@ -1,1 +1,1 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.154.98.199:18888#undefined HK | 43.154.98.199
+vless://1235431b-b6b8-4add-bff4-a6d71bcc4d71@94.74.111.192:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dl.google.com&fp=firefox&pbk=qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg&sid=c11a9913&type=tcp&headerType=none#undefined HK | 94.74.111.192

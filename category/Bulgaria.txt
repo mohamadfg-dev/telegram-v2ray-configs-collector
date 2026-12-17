@@ -1,1 +1,1 @@
-vless://16df1de4-c945-4978-acc0-29e37d6b3ce5@217.60.52.102:3747?flow=xtls-rprx-vision&security=reality&sni=bg47.static-s3.org&fp=firefox&pbk=i5bWgodU_XBuQ6ZkAuq0OJvy7UPzkn2gHY8wiQfRgwM&sid=06b075f8f33e69fa#🇧🇬 BG | 217.60.52.102
+vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#🇧🇬 BG | 195.123.226.21
