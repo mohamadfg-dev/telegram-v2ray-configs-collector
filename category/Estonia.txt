@@ -1,3 +1,1 @@
-vless://cd4d6821-8096-4f63-b853-9e587d72dadc@79.182.72.87:443?type=tcp&security=reality&sni=0dbe20t.pl9.pellwick.top&fp=firefox&pbk=NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM&sid=a0b179dd8354b7b2#🇪🇪 EE | 79.182.72.87
 vless://9a597d68-6688-4046-bf24-a5a541e115e0@77.83.198.104:8443?encryption=none&sid=f8d0271b4b5f9efc&flow=xtls-rprx-vision&fp=chrome&pbk=6FI4VM9WlQEGVjyCvLDQLz1jOkrzzhtfGl9eQTBn6HU&headerType=none&sni=www.apple.com&type=tcp&security=reality#🇪🇪 EE | 77.83.198.104
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@5.253.176.70:19999#🇪🇪 EE | 5.253.176.70

@@ -1,1 +1,1 @@
-vless://aeb891b8-defc-4148-5355-b078eefc9a58@lt.happy-cozy.com:443?mode=gun&security=reality&encryption=none&pbk=crrfc5CMT2oRHKZ0HIGB8MyOrfN3aFw36eIi6_VIYCs&fp=firefox&type=grpc&serviceName=UserService&sni=ufw.org&sid=595704f74eb6#🇱🇹 LT | 84.32.215.130
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.208.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇱🇹 LT | 87.86.208.16
