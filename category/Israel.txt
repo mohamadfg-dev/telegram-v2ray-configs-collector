@@ -1,1 +1,1 @@
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?encryption=none&fp=&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc#🇮🇱 IL | 109.66.98.46
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HrvCfh7EgSUwgfCA3OS4xNzYuMjU1LjE1IiwiYWRkIjoiNzkuMTc2LjI1NS4xNSIsInBvcnQiOjExMzcxLCJhaWQiOjAsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsInRscyI6InRscyIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1Iiwic2tpcC1jZXJ0LXZlcmlmeSI6dHJ1ZSwic25pIjoieG1maGxweS5jb20ifQ==
