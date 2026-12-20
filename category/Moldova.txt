@@ -1,1 +1,2 @@
 vless://narcod_ping@85.133.228.198:41546?type=tcp&path=/&host=varzesh3.com&headerType=http&security=none#🇲🇩 MD | 85.133.228.198
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.196.71:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇲🇩 MD | 158.173.196.71

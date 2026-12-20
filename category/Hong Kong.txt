@@ -1,1 +1,1 @@
-trojan://UX82473651@peaceful-lamprey.otter826.click:443?sni=peaceful-lamprey.otter826.click&type=tcp#undefined HK | 185.14.47.138
+trojan://UX82473651@185.14.47.138:443?allowInsecure=0&sni=peaceful-lamprey.otter826.click#undefined HK | 185.14.47.138
