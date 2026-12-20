@@ -1,2 +1,1 @@
 vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.234:8443?security=tls&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#🇰🇿 KZ | 196.198.111.234
-vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.214:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#🇰🇿 KZ | 196.198.111.214
