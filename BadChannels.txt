@@ -90,7 +90,6 @@ Not Match: https://t.me/s/netaccount
 Other Error: https://t.me/s/netfreedom0 
 Not Match: https://t.me/s/nim_vpn_ir 
 Not Match: https://t.me/s/noforcedheaven 
-Not Match: https://t.me/s/noviin_tel 
 Not Match: https://t.me/s/npvv2rayfilter 
 Not Match: https://t.me/s/ntconfig 
 Not Match: https://t.me/s/ntgreenplus 
@@ -164,6 +163,7 @@ Not Match: https://t.me/s/v2ray_v_vpn
 Not Match: https://t.me/s/v2ray_vmes 
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
+Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
@@ -198,11 +198,9 @@ Not Match: https://t.me/s/vpn_bal0uch
 Bad Configs: https://t.me/s/vpn_kade01 
 Not Match: https://t.me/s/vpn_kadeh_iran 
 Not Match: https://t.me/s/vpn_meliii 
-Other Error: https://t.me/s/vpnfail_v2ray 
 Other Error: https://t.me/s/vpnfastservice 
 Not Match: https://t.me/s/vpnhouse_official 
 Not Match: https://t.me/s/vpnplusee_free 
 Not Match: https://t.me/s/vpnstable 
 Not Match: https://t.me/s/vpnx1x 
 Not Match: https://t.me/s/vtworay_wolf 
-Other Error: https://t.me/s/vpnv2r4y 
