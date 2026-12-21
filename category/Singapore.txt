@@ -1,4 +1,4 @@
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#🇸🇬 SG | 43.174.246.25
+vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=/@Marisa_kristi#🇸🇬 SG | 142.91.101.39
 vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=/@Marisa_kristi#🇸🇬 SG | 142.91.101.39
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyNFdrMk5Tc3pyZkhuMjJ6ZW0xbFlW@188.166.220.70:37708#🇸🇬 SG | 188.166.220.70
-trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27190/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1#🇸🇬 SG | 35.185.183.217
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#🇸🇬 SG | 149.88.107.47

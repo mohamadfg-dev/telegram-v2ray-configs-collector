@@ -1,2 +1,3 @@
+trojan://UX82473651@94.177.131.173:443?sni=logical-kodiak.otter826.click&type=tcp#🇯🇵 JP | 94.177.131.173
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5#🇯🇵 JP | 23.175.24.78
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.91.16.50:5555#🇯🇵 JP | 47.91.16.50
