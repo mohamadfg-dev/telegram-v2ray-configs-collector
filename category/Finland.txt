@@ -7,3 +7,4 @@ vless://20ed6c14-1ddf-4a75-beeb-b12fa0b3ded5@153.80.241.249:443?security=reality
 vless://a42fdac4-53c7-4a5d-8655-4168eecbe43d@65.109.181.18:27014?security=none&encryption=none&headerType=http&type=tcp#🇫🇮 FI | 65.109.181.18
 vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@45.144.53.235:443?security=reality&encryption=none&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=gmb.khinikadze.com#🇫🇮 FI | 45.144.53.235
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#🇫🇮 FI | 46.62.152.237
+vless://3a308c69-233d-4f01-95cb-e9a3e394ee5f@gmb.khinikadze.com:443?security=reality&encryption=none&pbk=myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gmb.khinikadze.com#🇫🇮 FI | 45.144.53.235
