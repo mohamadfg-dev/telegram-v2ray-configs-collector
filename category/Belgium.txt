@@ -1,1 +1,2 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.78:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇧🇪 BE | 82.152.192.78
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.152.192.152:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇧🇪 BE | 82.152.192.152
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-be5155.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#🇧🇪 BE | 82.152.192.232
