@@ -1,4 +1,5 @@
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#🇯🇵 JP | 8.216.17.189
+trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#🇯🇵 JP | 94.177.131.173
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5#🇯🇵 JP | 23.175.24.78
+vmess://eyJhZGQiOiJtaTRsa3B1LWcwNi5qcDA2LWp6LXZtMC5lbnRyeS5mcjA1MjguYXJ0IiwiYWlkIjoxLCJob3N0IjoiIiwiaWQiOiIyMzc1MTUxZS04OGY4LTNhNjktYmY1Ny1jNDYyZmYyMGM2ZDgiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjI4Nzg4IiwicHMiOiLwn4ev8J+HtSBKUCB8IDE4LjE4My4xMTguMjM2Iiwic25pIjoibWk0bGtwdS1nMDYuanAwNi1qei12bTAuZW50cnkuZnIwNTI4LmFydCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#🇯🇵 JP | 8.216.9.217
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@163.8.44.9:19999#🇯🇵 JP | 163.8.44.9
