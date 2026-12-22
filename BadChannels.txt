@@ -29,6 +29,7 @@ Not Match: https://t.me/s/connect_sho
 Bad Response: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/customv2ray 
+Not Match: https://t.me/s/dalton_ping 
 Not Match: https://t.me/s/dargiiriis 
 Not Match: https://t.me/s/darkfiilter 
 Not Match: https://t.me/s/drvpn_net 
@@ -108,6 +109,7 @@ Bad Configs: https://t.me/s/proxie
 Not Match: https://t.me/s/proxse11 
 Bad Response: https://t.me/s/proxy_hiddfy 
 Not Match: https://t.me/s/proxy_hiddfy 
+Not Match: https://t.me/s/proxy_kafee 
 Other Error: https://t.me/s/proxy_mtproto_vpns_free 
 Bad Response: https://t.me/s/proxyandvpnofficial1 
 Not Match: https://t.me/s/proxyandvpnofficial1 
@@ -165,6 +167,7 @@ Not Match: https://t.me/s/v2ray_v_vpn
 Not Match: https://t.me/s/v2ray_vmes 
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
+Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
