@@ -1,1 +1,1 @@
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?sni=193.123.160.109&allowInsecure=1&type=tcp#🇯🇵 JP | 193.123.160.109
+vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=/ws&packetEncoding=xudp#🇯🇵 JP | 45.76.100.165
