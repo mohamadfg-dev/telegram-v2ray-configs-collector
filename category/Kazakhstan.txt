@@ -1,1 +1,1 @@
-vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=kz1.yndx-game.com#🇰🇿 KZ | 5.180.52.135
+vless://2a33b816-991a-4a10-8dd4-d570758dc484@2.27.130.64:443?security=reality&encryption=none&pbk=2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kz.pink-service.ru&sid=86b80f1e713a33ad#🇰🇿 KZ | 2.27.130.64
