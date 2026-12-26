@@ -29,7 +29,6 @@ Not Match: https://t.me/s/connect_sho
 Bad Response: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/cook_vpn 
 Not Match: https://t.me/s/customv2ray 
-Not Match: https://t.me/s/dalton_ping 
 Not Match: https://t.me/s/dargiiriis 
 Not Match: https://t.me/s/darkfiilter 
 Not Match: https://t.me/s/drvpn_net 
@@ -178,6 +177,7 @@ Not Match: https://t.me/s/v2rayngcloud
 Not Match: https://t.me/s/v2rayngn 
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
+Bad Configs: https://t.me/s/v2rayngvpn_1 
 Not Match: https://t.me/s/v2rayvpn2 
 Not Match: https://t.me/s/v2reay 
 Not Match: https://t.me/s/v2ret 
@@ -210,4 +210,3 @@ Not Match: https://t.me/s/vpnstable
 Not Match: https://t.me/s/vpnx1x 
 Not Match: https://t.me/s/vtworay_wolf 
 Not Match: https://t.me/s/wancloudfa 
-Bad Configs: https://t.me/s/as12rgh 
