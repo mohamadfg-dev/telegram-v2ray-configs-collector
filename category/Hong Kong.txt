@@ -1,1 +1,1 @@
-trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&peer=peaceful-lamprey.otter826.click&security=tls#undefined HK | 185.14.47.138
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@db66aft.ch1.h1clayd.click:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none#undefined HK | 82.24.145.200
