@@ -18,6 +18,7 @@ Not Match: https://t.me/s/avaalvpn
 Bad Response: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/bislullproxy 
 Not Match: https://t.me/s/black_vpn1 
+Bad Configs: https://t.me/s/bored_vpn 
 Not Match: https://t.me/s/canfing_vpn 
 Not Match: https://t.me/s/chanel_v2ray_2 
 Not Match: https://t.me/s/change_ip1 
@@ -108,6 +109,7 @@ Not Match: https://t.me/s/outlineopenkey
 Not Match: https://t.me/s/outlinev2rayng 
 Not Match: https://t.me/s/outlinevpn_ru 
 Not Match: https://t.me/s/parsashonam 
+Not Match: https://t.me/s/payam_nsi 
 Bad Configs: https://t.me/s/proxie 
 Not Match: https://t.me/s/proxse11 
 Bad Response: https://t.me/s/proxy_hiddfy 
@@ -134,7 +136,6 @@ Not Match: https://t.me/s/server_nekobox
 Not Match: https://t.me/s/serversiran11 
 Not Match: https://t.me/s/seven_ping 
 Not Match: https://t.me/s/shadowproxy66 
-Other Error: https://t.me/s/shadowsockskeys 
 Bad Configs: https://t.me/s/sinavm 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
@@ -171,6 +172,7 @@ Not Match: https://t.me/s/v2ray_v_vpn
 Not Match: https://t.me/s/v2ray_vmes 
 Not Match: https://t.me/s/v2ray_vmess_free 
 Bad Configs: https://t.me/s/v2rayargon 
+Bad Configs: https://t.me/s/v2raych 
 Not Match: https://t.me/s/v2rayfast_7 
 Other Error: https://t.me/s/v2rayfree 
 Not Match: https://t.me/s/v2rayfree_server 
@@ -181,7 +183,6 @@ Not Match: https://t.me/s/v2rayngn
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
 Bad Configs: https://t.me/s/v2rayngvpn_1 
-Other Error: https://t.me/s/v2rayprotocol 
 Not Match: https://t.me/s/v2rayvpn2 
 Not Match: https://t.me/s/v2reay 
 Not Match: https://t.me/s/v2ret 
@@ -197,8 +198,8 @@ Not Match: https://t.me/s/vmess_iran
 Bad Response: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmess_vless_v2rayng 
 Not Match: https://t.me/s/vmessiran 
-Other Error: https://t.me/s/vmesskhodam 
 Not Match: https://t.me/s/vmessorg 
+Other Error: https://t.me/s/vmessprotocol 
 Not Match: https://t.me/s/vp_n1 
 Not Match: https://t.me/s/vpn451 
 Not Match: https://t.me/s/vpn4ir_1 
