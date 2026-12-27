@@ -1,3 +1,2 @@
 vless://626b07bd-81c4-4212-be7a-27442a579620@5.180.173.222:448?security=reality&encryption=none&pbk=y4_NnPQc2X8Bj97LpUL9r9xuK-R2pLwjd5cZbBw2HSo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=15052edc8120b63d#🇪🇸 ES | 5.180.173.222
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?encryption=none&security=tls&sni=es1.efv.me&fp=chrome&insecure=0&allowInsecure=0&type=xhttp&host=es1.efv.me&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&mode=stream-one#🇪🇸 ES | 157.228.69.151
 vless://4d263c1a-fbb9-4946-a639-1de531120cde@185.18.250.67:8080?encryption=none&security=none&type=xhttp&host=amazon.joingulf.lol&path=/awduhiawad?ed=2560&mode=auto#🇪🇸 ES | 185.18.250.67
