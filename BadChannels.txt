@@ -1,4 +1,5 @@
 Not Match: https://t.me/s/AchaVPN 
+Not Match: https://t.me/s/Artemisvpn1 
 Bad Response: https://t.me/s/vless_config 
 Not Match: https://t.me/s/vless_config 
 Bad Response: https://t.me/s/heyatserver 
@@ -8,6 +9,7 @@ Not Match: https://t.me/s/nim_vpn_ir
 Not Match: https://t.me/s/keysOutline 
 Not Match: https://t.me/s/ana_service 
 Not Match: https://t.me/s/apple_x1 
+Not Match: https://t.me/s/argo_vpn1 
 Not Match: https://t.me/s/argooo_vpn 
 Not Match: https://t.me/s/armodvpn 
 Not Match: https://t.me/s/arv2ray 
@@ -132,7 +134,7 @@ Not Match: https://t.me/s/server_nekobox
 Not Match: https://t.me/s/serversiran11 
 Not Match: https://t.me/s/seven_ping 
 Not Match: https://t.me/s/shadowproxy66 
-Bad Configs: https://t.me/s/shh_proxy 
+Other Error: https://t.me/s/shadowsockskeys 
 Bad Configs: https://t.me/s/sinavm 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
@@ -179,6 +181,7 @@ Not Match: https://t.me/s/v2rayngn
 Not Match: https://t.me/s/v2rayngseven 
 Not Match: https://t.me/s/v2rayngte 
 Bad Configs: https://t.me/s/v2rayngvpn_1 
+Other Error: https://t.me/s/v2rayprotocol 
 Not Match: https://t.me/s/v2rayvpn2 
 Not Match: https://t.me/s/v2reay 
 Not Match: https://t.me/s/v2ret 
@@ -196,7 +199,6 @@ Not Match: https://t.me/s/vmess_vless_v2rayng
 Not Match: https://t.me/s/vmessiran 
 Other Error: https://t.me/s/vmesskhodam 
 Not Match: https://t.me/s/vmessorg 
-Other Error: https://t.me/s/vmessprotocol 
 Not Match: https://t.me/s/vp_n1 
 Not Match: https://t.me/s/vpn451 
 Not Match: https://t.me/s/vpn4ir_1 
