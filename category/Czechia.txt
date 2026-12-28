@@ -1,1 +1,1 @@
-vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#🇨🇿 CZ | 81.2.237.88
+vless://01446051-b2fc-4f3d-a85c-7c211e6d5da9@arubcheck2.footballfantasyforum.com:8443?security=tls&alpn=h2,http/1.1&encryption=none&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=arubcheck2.footballfantasyforum.com#🇨🇿 CZ | 81.2.237.88
