@@ -1,3 +1,1 @@
 vless://b37be529-83c9-4851-a3cf-73d7d05bf308@45.130.125.76:8443?path=/&security=tls&encryption=none&insecure=0&host=drrfddgbv.turbooserver.net.tr&type=ws&allowInsecure=0&sni=drrfddgbv.turbooserver.net.tr#🇷🇸 RS | 45.130.125.76
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@87.86.210.7:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇷🇸 RS | 87.86.210.7
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@150.40.126.61:443?security=reality&encryption=none&pbk=vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=rs01.importmsk.org#🇷🇸 RS | 150.40.126.61
