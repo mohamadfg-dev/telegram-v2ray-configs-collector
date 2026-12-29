@@ -75,7 +75,7 @@ Not Match: https://t.me/s/kurdistan_vpn_perfectt
 Not Match: https://t.me/s/lexernet 
 Not Match: https://t.me/s/lightning6 
 Not Match: https://t.me/s/lombo_channel 
-Bad Configs: https://t.me/s/lranonline_new 
+Not Match: https://t.me/s/lranonline_new 
 Not Match: https://t.me/s/mahanvpn 
 Not Match: https://t.me/s/mahxray 
 Bad Response: https://t.me/s/manzariyeh_rasht 
@@ -89,12 +89,12 @@ Not Match: https://t.me/s/mood_tarinhaa
 Bad Response: https://t.me/s/msv2flyng 
 Not Match: https://t.me/s/msv2flyng 
 Not Match: https://t.me/s/msv2ray 
+Bad Configs: https://t.me/s/mtproxy_lists 
 Bad Response: https://t.me/s/nationalproxytelegram 
 Not Match: https://t.me/s/nationalproxytelegram 
 Not Match: https://t.me/s/netaccount 
 Not Match: https://t.me/s/nim_vpn_ir 
 Not Match: https://t.me/s/noforcedheaven 
-Not Match: https://t.me/s/noviin_tel 
 Not Match: https://t.me/s/npvv2rayfilter 
 Not Match: https://t.me/s/ntconfig 
 Not Match: https://t.me/s/ntgreenplus 
@@ -112,12 +112,14 @@ Bad Configs: https://t.me/s/proxie
 Not Match: https://t.me/s/proxse11 
 Bad Response: https://t.me/s/proxy_hiddfy 
 Not Match: https://t.me/s/proxy_hiddfy 
+Not Match: https://t.me/s/proxy_kafee 
 Other Error: https://t.me/s/proxy_mtproto_vpns_free 
 Bad Configs: https://t.me/s/proxy_v2box 
 Bad Response: https://t.me/s/proxyandvpnofficial1 
 Not Match: https://t.me/s/proxyandvpnofficial1 
 Not Match: https://t.me/s/proxycrone 
 Not Match: https://t.me/s/proxygodratmand 
+Bad Configs: https://t.me/s/prrofile_purple 
 Not Match: https://t.me/s/prroxyng 
 Not Match: https://t.me/s/psiphonf 
 Not Match: https://t.me/s/pydriclub 
@@ -136,6 +138,7 @@ Not Match: https://t.me/s/seven_ping
 Not Match: https://t.me/s/shadowproxy66 
 Bad Configs: https://t.me/s/shh_proxy 
 Bad Configs: https://t.me/s/sinavm 
+Not Match: https://t.me/s/singbox1 
 Not Match: https://t.me/s/sobyv2ray 
 Other Error: https://t.me/s/spikevpn 
 Not Match: https://t.me/s/srcvpn 
@@ -214,4 +217,4 @@ Not Match: https://t.me/s/vpnstable
 Not Match: https://t.me/s/vpnx1x 
 Not Match: https://t.me/s/vtworay_wolf 
 Not Match: https://t.me/s/wancloudfa 
-Other Error: https://t.me/s/vpnv2r4y 
+Other Error: https://t.me/s/as12rgh 
