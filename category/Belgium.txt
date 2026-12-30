@@ -1,2 +1,1 @@
-trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#🇧🇪 BE | 13.143.171.36
-trojan://hgjkkjk66-vpnjantit.com@13.143.171.36:8443?security=tls&sni=be1.vpnjantit.com&type=tcp&headerType=none#🇧🇪 BE | 13.143.171.36
+trojan://hgjkkjk66-vpnjantit.com@be1.vpnjantit.com:8443#🇧🇪 BE | 13.143.171.36
