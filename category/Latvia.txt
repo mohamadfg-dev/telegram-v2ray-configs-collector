@@ -1,2 +1,1 @@
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#🇱🇻 LV | 31.58.46.233
 vless://5da05cf7-9913-45a9-a7c6-71a41b1cd713@l4.l-itx.info:7443?mode=gun&security=reality&encryption=none&authority=colorlib.com&pbk=F2MKDw5CCtP1oXIej2EgNxB01k3eyNu7tKCFfucgnRA&fp=chrome&type=grpc&serviceName=xyz&sni=colorlib.com&sid=6ba85179e30d4fc3#🇱🇻 LV | 216.173.71.79
