@@ -1,1 +1,1 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@84.75.165.25:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#🇳🇴 NO | 84.75.165.25
+vmess://eyJhZGQiOiIyMTcuNzkuMTE3LjIwIiwiYWlkIjoiMCIsImFsbG93SW5zZWN1cmUiOiIxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJpbnNlY3VyZSI6IjEiLCJuZXQiOiJ0Y3AiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+Hs/Cfh7QgTk8gfCAyMTcuNzkuMTE3LjIwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
