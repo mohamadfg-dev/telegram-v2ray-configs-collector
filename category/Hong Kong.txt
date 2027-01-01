@@ -1,1 +1,2 @@
-vmess://eyJhZGQiOiI0Ny44My4xNzEuMTc2IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjU3ZjVjMmJkLWJiNzktNGZkOC1lZWExLWE4NGQxZGRmM2EyMSIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii8iLCJwb3J0IjoiMjAyOTIiLCJwcyI6InVuZGVmaW5lZCBISyB8IDQ3LjgzLjE3MS4xNzYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ==
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0Mjg3NzQ3NTk5NzU@34.96.133.153:30334#undefined HK | 34.96.133.153
+vless://8ab86707-6dc1-43bc-8a90-39000f8ee7c0@16.106.48.199:2053?security=reality&encryption=none&pbk=IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=855e3367#undefined HK | 16.106.48.199
