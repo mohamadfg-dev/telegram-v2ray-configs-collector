@@ -1,2 +1,1 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0Mjg3NzQ3NTk5NzU@34.96.133.153:30334#undefined HK | 34.96.133.153
-vless://8ab86707-6dc1-43bc-8a90-39000f8ee7c0@16.106.48.199:2053?security=reality&encryption=none&pbk=IUwuvwwZB62A-Due0C3vUEWXNmZD1oizU4LjWBA_rkI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aws.amazon.com&sid=855e3367#undefined HK | 16.106.48.199
