@@ -2,8 +2,8 @@ vless://8361e3fc-479d-466f-9583-4971c2cf2d03@finporkzov.com:443?security=reality
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#🇬🇧 GB | 141.98.101.179
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#🇬🇧 GB | 141.98.101.179
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpuODdjTTBMdjdZM1Q=@66.163.117.245:443#🇬🇧 GB | 66.163.117.245
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@57.128.141.208:19999#🇬🇧 GB | 57.128.141.208
 vless://fab7bf9c-ddb9-4563-8a04-fb01ce6c0fbf@102.177.189.29:8880?security=none&encryption=none&type=ws&host=hk.laoyoutiao.link&path=/TelegramU0001F1E8U0001F1F3#🇬🇧 GB | 102.177.189.29
+vless://17d461d2-2f7f-475c-95f0-668bc4ac4a9e@140.225.209.136:24443?security=reality&encryption=none&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=cdn.onecloudstream.com&sid=630ef6ed156efe69#🇬🇧 GB | 140.225.209.136
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@198.244.178.94:19999#🇬🇧 GB | 198.244.178.94
 vless://1d00151e-a3c7-479a-877a-0aac4011c6cb@51.24.252.205:443?encryption=none&security=tls&sni=aws94-bffb.ir-learn.com&fp=chrome&alpn=http/1.1&insecure=1&allowInsecure=1&type=ws&path=/#🇬🇧 GB | 51.24.252.205
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.99.190.118:19999#🇬🇧 GB | 172.99.190.118

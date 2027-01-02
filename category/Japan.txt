@@ -1,4 +1,5 @@
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.10.204:5555?#🇯🇵 JP | 8.216.10.204
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.3.160:5555#🇯🇵 JP | 8.216.3.160
+vless://cc3e05f7-7971-4e82-bf03-f02feee5bb56@43.167.222.161:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mXhU1DPXD32ff2fenSVr87c-SvWcbXgdaPNVoNMT8AY&security=reality&sid=0123456789abcdef&sni=www.cloudflare.com&type=tcp#🇯🇵 JP | 43.167.222.161
 vless://81d425a5-d456-4e0a-bf77-e6b5904e5a69@dl1.viramiss.ir:2096?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00&pbk=OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0&fp=chrome&type=xhttp&sni=Aparat.com&sid=a3d8fe580e902db4#🇯🇵 JP | 54.238.86.97
 vless://81d425a5-d456-4e0a-bf77-e6b5904e5a69@dl1.viraku.ir:2096?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.m-NE7DJeGYnVqZv4eXuWwpgQ7n4g03PTTYRTCipqd00&pbk=OldFNzXLyryYy9IR_Eh6lKeKN15Socot16gMWVaA9U0&fp=chrome&type=xhttp&sni=Aparat.com&sid=4c911aceb97e2860#🇯🇵 JP | 54.238.86.97
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?encryption=none&security=reality&sni=itunes.apple.com&fp=chrome&pbk=GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A&sid=9dde1fdb&type=ws&host=itunes.apple.com&path=/ws&packetEncoding=xudp#🇯🇵 JP | 45.76.100.165

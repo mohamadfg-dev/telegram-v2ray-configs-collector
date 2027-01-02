@@ -1,12 +1,11 @@
 vless://fe48773b-df06-409a-bc61-117cd8fb1eb7@172.232.33.18:443?security=reality&encryption=none&pbk=PTlW40u-tHGDlObhSKFN4tntrfHLgNPlHqg1oYqyY1o&headerType=http&fp=chrome&spx=/&type=tcp&sni=ftp.debian.org&sid=b5ecd44d#🇫🇷 FR | 172.232.33.18
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=passport.yandex.ru&fp=random&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&headertype=none#🇫🇷 FR | 161.97.160.224
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22223?encryption=none&security=none&type=tcp#🇫🇷 FR | 15.188.158.67
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22223?encryption=none&security=none&type=tcp#🇫🇷 FR | 51.44.140.49
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.109.228.149:19999#🇫🇷 FR | 38.109.228.149
-vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=passport.yandex.ru&fp=random&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&sid=e6&headertype=none#🇫🇷 FR | 161.97.160.224
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22222?encryption=none&security=none&type=tcp#🇫🇷 FR | 15.188.158.67
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22222?encryption=none&security=none&type=tcp#🇫🇷 FR | 51.44.140.49
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@91.134.82.243:19999?#🇫🇷 FR | 91.134.82.243
+vmess://eyJ2IjoiMiIsInBzIjoi8J+Hq/Cfh7cgRlIgfCA3OS4xMjcuMTM0LjI0MyIsImFkZCI6Ijc5LjEyNy4xMzQuMjQzIiwicG9ydCI6MTI3MCwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6InhtZmhscHkuY29tIn0=
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@15.237.249.74:443#🇫🇷 FR | 15.237.249.74
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@35.181.4.41:443#🇫🇷 FR | 35.181.4.41
 vless://48802392-206f-44de-85e8-2f5fc88711f7@195.133.80.217:4443?security=reality&encryption=none&pbk=4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl1.alif-proxy.ru&sid=112b9fe2d0fd5089#🇫🇷 FR | 195.133.80.217
 vless://4fa99947-1d0a-4b57-a299-3295f9b4143f@pl1.alif-proxy.ru:4443?security=reality&encryption=none&pbk=4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=pl1.alif-proxy.ru&sid=112b9fe2d0fd5089#🇫🇷 FR | 195.133.80.217
@@ -15,5 +14,4 @@ vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22223?encryption=none&
 vless://b585dc5e-55bf-4a8b-913a-27c9ccac05c3@149.202.58.99:443?path=/vws/&security=tls&encryption=none&insecure=0&host=bab-6.site&fp=chrome&type=ws&allowInsecure=0&sni=bab-6.site#🇫🇷 FR | 149.202.58.99
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22224?encryption=none&security=none&type=tcp#🇫🇷 FR | 15.188.158.67
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22224?encryption=none&security=none&type=tcp#🇫🇷 FR | 51.44.140.49
-vless://e4514801-0d5a-42ba-869f-39bd605aef9e@15.188.158.67:22223?encryption=none&security=none&type=tcp#🇫🇷 FR | 15.188.158.67
 vless://e4514801-0d5a-42ba-869f-39bd605aef9e@51.44.140.49:22223?encryption=none&security=none&type=tcp#🇫🇷 FR | 51.44.140.49
